@@ -1435,7 +1435,7 @@
           "moon_parallactic_angle": {
             "type": "number",
             "format": "float",
-            "description": "The angle between the celestial pole and the moon's position\nrelative to the observer's location, measured in degrees.\n",
+            "description": "The Moon's parallactic angle, in degrees, is measured at the Moon's\napparent position in the sky, between the direction toward the north\ncelestial pole and the direction toward the observer's zenith.\n",
             "example": 30.1
           },
           "moon_illumination_percentage": {
