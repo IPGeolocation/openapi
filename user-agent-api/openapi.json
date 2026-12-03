@@ -180,6 +180,8 @@
                 "properties": {
                   "uaString": {
                     "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S",
                     "description": "The custom user agent string to parse.",
                     "example": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_11_2) AppleWebKit/601.3.9 (KHTML, like Gecko) Version/9.0.2 Safari/601.3.9"
                   }
@@ -320,7 +322,9 @@
                     "description": "Array of user agent strings to parse. Maximum 50,000 entries per request.\nA `null` or blank entry fails the whole request with HTTP 400. An empty\narray is not an error: it returns HTTP 200 with `[]` and 0 credits.\n",
                     "maxItems": 50000,
                     "items": {
-                      "type": "string"
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
                     },
                     "example": [
                       "Mozilla/5.0 (Linux; Android 8.0.0; SM-G960F Build/R16NW) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36",
