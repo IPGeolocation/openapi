@@ -279,6 +279,8 @@ paths:
               properties:
                 uaString:
                   type: string
+                  minLength: 1
+                  pattern: '\S'
                   description: The custom user agent string to parse.
                   example: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_11_2) AppleWebKit/601.3.9 (KHTML, like Gecko) Version/9.0.2 Safari/601.3.9"
 
@@ -419,6 +421,8 @@ paths:
                   maxItems: 50000
                   items:
                     type: string
+                    minLength: 1
+                    pattern: '\S'
                   example:
                     - "Mozilla/5.0 (Linux; Android 8.0.0; SM-G960F Build/R16NW) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36"
                     - "Mozilla/5.0 (X11; U; Linux armv7l like Android; en-us) AppleWebKit/531.2+ (KHTML, like Gecko) Version/5.0 Safari/533.2+ Kindle/3.0+"
